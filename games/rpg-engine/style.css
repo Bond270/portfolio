@@ -1,0 +1,70 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+
+#game {
+    width: 70%;
+    margin: 100px auto;
+}
+
+
+#textbox {
+    border: 2px solid white;
+    padding: 25px;
+    min-height: 180px;
+    width: 80%;
+    margin: auto;
+    text-align: left;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+
+button {
+    margin-top: 30px;
+    padding: 15px 40px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.back-button {
+
+    display:inline-block;
+
+    margin-bottom:30px;
+
+    color:white;
+
+    text-decoration:none;
+
+    border:1px solid white;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+}
+
+
+.back-button:hover {
+
+    color:pink;
+
+    border-color:pink;
+
+}
+
+
+.demo-info {
+
+    color:#aaa;
+
+    margin-bottom:30px;
+
+}

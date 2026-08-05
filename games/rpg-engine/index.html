@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>The Night</title>
+
+    <a href="../../index.html" class="back-button">
+    ← Back to Portfolio
+</a>
+
+<p class="demo-info">
+
+Modular RPG Engine Demo v0.1
+
+<br>
+
+Prototype built with HTML, CSS & JavaScript
+
+</p>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div id="game">
+
+
+<div id="stats">
+
+Name: Unknown
+<br>
+Clan: None
+<br>
+Humanity: 5
+<br>
+Hunger: 0
+<br>
+Willpower: 3
+<br>
+Health: 10
+
+</div>
+
+
+
+<h1>The Night</h1>
+
+
+
+<div id="textbox">
+
+
+Welcome to the night.
+
+
+<br><br>
+
+
+What is your name?
+
+
+<br><br>
+
+
+<input id="nameInput" placeholder="Enter your name">
+
+
+
+<br><br>
+
+
+
+Choose your clan:
+
+
+<br><br>
+
+
+
+<select id="clanChoice">
+
+
+<option value="Brujah">
+Brujah - Strength, rebellion, passion
+</option>
+
+
+<option value="Ventrue">
+Ventrue - Control, leadership, authority
+</option>
+
+
+<option value="Toreador">
+Toreador - Beauty, emotion, perception
+</option>
+
+
+<option value="Nosferatu">
+Nosferatu - Secrets, shadows, survival
+</option>
+
+
+</select>
+
+
+
+<br><br>
+
+
+
+Choose your personality:
+
+
+<br><br>
+
+
+
+<select id="personalityChoice">
+
+
+<option value="Brave">
+Brave - High Willpower
+</option>
+
+
+<option value="Cautious">
+Cautious - Careful and strategic
+</option>
+
+
+<option value="Ambitious">
+Ambitious - Power at any cost
+</option>
+
+
+<option value="Compassionate">
+Compassionate - Strong Humanity
+</option>
+
+
+</select>
+
+
+
+<br><br>
+
+
+
+<button onclick="startGame()">
+
+Begin
+
+</button>
+
+
+
+<br><br>
+
+
+
+<button onclick="restartGame()" id="restartButton">
+
+Restart
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+
+</html>
